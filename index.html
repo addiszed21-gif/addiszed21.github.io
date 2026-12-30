@@ -805,9 +805,12 @@ footer p:last-child {
   text-align: left;
   gap: 25px;
 }
-.hero-text-content {
+.hero-content {
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
   text-align: left;
-  order: 1;
+  gap: 15px;
+}
 }
 
 .hero-image-wrapper {
@@ -871,9 +874,23 @@ footer p:last-child {
   max-height: 480px;
   object-fit: contain;
 }
-  .small-title { font-size: 25px; }
-  .hero h1 { font-size: 30px; }
-  .hero p { font-size: 16px; }
+.small-title {
+  font-size: 23px;
+  margin-bottom: 12px;
+}
+
+.hero h1 {
+  font-size: 27px;
+  line-height: 1.25;
+  margin: 10px 0 15px;
+}
+
+.hero p {
+  font-size: 14px;
+  line-height: 1.5;
+  margin-left: 0;
+  margin-right: 0;
+}
 
   section { margin: 20px 10px; padding: 30px 18px; }
   section h2 { font-size: 28px; }
