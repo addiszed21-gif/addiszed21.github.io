@@ -798,15 +798,13 @@ footer p:last-child {
 ========================= */
 @media (max-width: 800px) {
   nav a { margin: 0 6px; font-size: 14px; }
-
-  .hero { padding: 60px 25px; }
+.hero { padding: 60px 15px; }
 .hero-content {
-  grid-template-columns: 1fr 0.8fr;
+  grid-template-columns: 1fr 1fr;
   align-items: center;
   text-align: left;
-  gap: 12px;
+  gap: 25px;
 }
-
 .hero-text-content {
   text-align: left;
   order: 1;
@@ -814,6 +812,10 @@ footer p:last-child {
 
 .hero-image-wrapper {
   order: 2;
+  width: 100%;
+  min-width: 0;
+  justify-content: center;
+  align-items: center;
 }
 .hero p {
   margin-left: 0;
@@ -822,9 +824,10 @@ footer p:last-child {
   .hero h1 { font-size: 36px; }
 .hero-image {
   width: 100%;
-  max-width: 300px;
-  height: 400px;
-  object-fit: contain;
+  max-width: 400px;
+  height: 500px;
+  object-fit: cover;
+  object-position: center top;
 }
   .about-grid,
   .projects-grid,
