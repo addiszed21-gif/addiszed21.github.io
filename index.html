@@ -800,19 +800,14 @@ footer p:last-child {
   nav a { margin: 0 6px; font-size: 14px; }
 .hero { padding: 60px 15px; }
 .hero-content {
-  grid-template-columns: 1fr 1fr;
-  align-items: center;
-  text-align: left;
-  gap: 25px;
-}
-.hero-content {
   grid-template-columns: 1.1fr 0.9fr;
   align-items: center;
   text-align: left;
   gap: 15px;
 }
+  .hero .hero-text-content {
+  align-self: center;
 }
-
 .hero-image-wrapper {
   order: 2;
   width: 100%;
@@ -823,8 +818,11 @@ footer p:last-child {
 .hero p {
   margin-left: 0;
   margin-right: 0;
+}.hero h1 {
+  font-size: 27px;
+  line-height: 1.25;
+  margin: 10px 0 15px;
 }
-  .hero h1 { font-size: 36px; }
 .hero-image {
   width: 100%;
   max-width: 400px;
@@ -859,8 +857,6 @@ footer p:last-child {
   .service-card { min-height: 300px; padding: 32px 24px 28px; }
 
   .pricing-card { padding: 34px 24px 28px; }
-}
-
 @media (max-width: 450px) {
   nav { padding: 12px 5px; }
   nav a { display: inline-block; margin: 4px; font-size: 13px; }
