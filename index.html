@@ -130,6 +130,7 @@ nav a:hover {
 
 .hero-image-wrapper {
   display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: stretch;
   width: 100%;
@@ -151,7 +152,17 @@ nav a:hover {
   box-shadow: 0 20px 50px rgba(0,0,0,0.25);
   animation: imageFloat 4s ease-in-out infinite;
 }
-
+.hero-image-second {
+  width: 100%;
+  max-width: 430px;
+  height: 300px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 0;
+  margin-top: 15px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.25);
+  animation: imageFloat 4s ease-in-out infinite;
+}
 /* =========================
    BUTTONS
 ========================= */
@@ -816,6 +827,7 @@ footer p:last-child {
   min-width: 0;
   justify-content: center;
   align-items: center;
+  flex-direction: column;
 }
 .hero p {
   margin-left: 0;
@@ -831,6 +843,14 @@ footer p:last-child {
   height: 500px;
   object-fit: cover;
   object-position: center top;
+}
+  .hero-image-second {
+  width: 100%;
+  max-width: 400px;
+  height: 250px;
+  object-fit: cover;
+  object-position: center;
+  margin-top: 12px;
 }
   .about-grid,
   .projects-grid,
@@ -992,14 +1012,22 @@ footer p:last-child {
     </div>
 
     <div class="hero-image-wrapper">
-      <img src="Ol.png"
-     alt="Addisu Zewude - Web Developer"
-     class="hero-image"
-     loading="eager"
-     fetchpriority="high"
-     decoding="async">
-    </div>
-  </div>
+
+  <img src="Ol.png"
+       alt="Addisu Zewude - Web Developer"
+       class="hero-image"
+       loading="eager"
+       fetchpriority="high"
+       decoding="async">
+
+  <img src="Ad.jpg"
+       alt="Addisu Zewude - Professional Photo"
+       class="hero-image-second"
+       loading="lazy"
+       decoding="async">
+
+</div>
+</div>
 </header>
 
 <!-- ABOUT -->
